@@ -89,7 +89,7 @@ export const site = {
     items: [
       { figure: '1st', event: 'Open Loop 2026', detail: 'A national-level hackathon with teams from 14+ states. My team and I won with FormPilot.', when: 'Apr 2026', href: '/work/formpilot/' },
       { figure: 'Top 40', event: 'Hack BLR 2026', detail: 'VoiceRx, a voice health assistant, built alone against 2,500+ teams.', when: 'Apr 2026', href: '/work/voicerx/' },
-      { figure: 'Top 41', event: 'OpenAI DevDay Exchange', detail: 'Selected from thousands of applications for the community hackathon in Bengaluru.', when: 'Oct 2026' },
+      { figure: 'Chosen', event: 'OpenAI DevDay Exchange', detail: 'One of about 150 people picked from over 1,000 applicants for the community hackathon in Bengaluru.', when: 'Oct 2026' },
       { figure: '2/2', event: 'GRIT Awards 2026', detail: 'Won both the Content and the Hackathons categories at NIAT.', when: '2026' },
       { figure: 'Award', event: 'Technology Innovators Award', detail: 'Certificate of achievement.', when: 'Aug 2026' },
       { figure: 'Top 3', event: 'NIAT Ideathon 2025', detail: 'A podium finish with my team.', when: '2025' },
@@ -101,7 +101,7 @@ export const site = {
   karyo: {
     heading: 'KĀRYO',
     // [[c|text]] marks a highlight: c is b (blue), k (ink) or t (tone).
-    story: 'KĀRYO is the agency I founded in [[b|August 2025]] to sell websites and clinic software to local businesses in Bengaluru. We find clients the direct way, [[k|door to door]], starting with clinics and neighbourhood shops. I lead the backend, business development and client outreach. We build the websites, including the one for [[t|ISKCON Visakhapatnam]], and the tools that run the agency itself: the Client Onboarding Manager for quotations and [[t|GST invoices]], and a Lead Intelligence Agent that decides which doors to knock on next. Every proposal, contract and invoice template is written in house, international clients included. So far the agency and my products have brought in [[b|6 figures in revenue]], and I have pitched KĀRYO to [[k|a VC and an angel investor]].',
+    story: 'KĀRYO is the agency I founded in [[b|August 2025]] to sell websites and clinic software to local businesses in Bengaluru. We find clients the direct way, [[k|door to door]], starting with clinics and neighbourhood shops. I lead the backend, business development and client outreach. We build the websites, including the one for [[t|ISKCON Visakhapatnam]], and the tools that run the agency itself: the Client Onboarding Manager for quotations and [[t|GST invoices]], and a Lead Intelligence Agent that decides which doors to knock on next. Every proposal, contract and invoice template is written in house, international clients included. I have pitched KĀRYO to [[k|a VC and an angel investor]].',
     close: 'See what KĀRYO is doing now.',
     lead: 'I founded KĀRYO in August 2025: an agency that sells websites and clinic software to local businesses in Bengaluru. We find clients the direct way, door to door, starting with clinics and local shops.',
     work: [
@@ -109,7 +109,6 @@ export const site = {
       'Client websites, including ISKCON Visakhapatnam (Next.js, Tailwind)',
       'Internal AI tools: the Client Onboarding Manager and the Lead Intelligence Agent',
       'Every operating document written in house: proposals, contracts, GST invoices, international clients',
-      '6 figures in revenue through the agency and my products',
       'Pitched to a VC and an angel investor',
     ],
     built: ['client-onboarding-manager', 'lead-intelligence-agent', 'iskcon-visakhapatnam'],
@@ -135,7 +134,7 @@ export const site = {
       { title: 'Student Builder Group Leader, AWS', when: 'Public since 31 Oct 2026', text: 'A student-led role, not employment or an internship. #AWSsbgl' },
       { title: 'Finance Head, ED Club', when: '2025 · First year of B.Tech', text: 'Co-organised 4+ events: an IPL auction, a build-a-product-in-30-minutes pitch, a sponsored teams event and an entrepreneurship debate. The biggest drew 140+ people, and I spoke to large audiences. Best Member, Entrepreneurship Club 2025.' },
       { title: 'Project Admin, ECSoC', when: '2026', text: 'crewai-recipes: open-source CrewAI templates on NVIDIA NIM.' },
-      { title: 'Contributor, GSSoC', when: '2026', text: '18 pull requests merged in GirlScript Summer of Code.' },
+      { title: 'Contributor, GSSoC', when: '2026', text: '11 pull requests merged in GirlScript Summer of Code.' },
       { title: 'Google Campus Ambassador', when: 'Until Jan 2026', text: 'Past role.' },
     ],
     recognition: [
@@ -145,7 +144,7 @@ export const site = {
       'Top Prompt Creator, Google Pitch Night',
     ],
     now: [
-      'Eligent: live, with paying users, and my top priority',
+      'Eligent: launched August 2026. Two people outside the team have paid.',
       'Founder, KĀRYO: websites and clinic software for local businesses',
       'EDC President 2026-27, Entrepreneurship Development Club, NIAT',
       'Student Builder Group Leader, AWS: a student-led role',
@@ -164,7 +163,7 @@ export const site = {
   updates: [
     { datetime: '2026-11-07', date: '5 to 7 Nov 2026', text: 'Competed at ETHGlobal Mumbai with my team.', href: '/record/#log-competitions' },
     { datetime: '2026-10-31', date: '31 Oct 2026', text: 'Announced my role as Student Builder Group Leader, AWS, a student-led role. #AWSsbgl', href: '/about/#roles' },
-    { datetime: '2026-10-10', date: '10 Oct 2026', text: 'Selected among the top 41 from thousands of applications for the OpenAI DevDay Exchange community hackathon in Bengaluru.', href: '/record/#wins' },
+    { datetime: '2026-10-10', date: '10 Oct 2026', text: 'Chosen as one of about 150 from over 1,000 applicants for the OpenAI DevDay Exchange community hackathon in Bengaluru.', href: '/record/#wins' },
     { datetime: '2026-08-30', date: '29 and 30 Aug 2026', text: 'Built Eligent in 24 hours at The Hive Sprint, Startup Park Bengaluru.', href: '/work/eligent/' },
     { datetime: '2026-08-10', date: '10 Aug 2026', text: 'Received the Technology Innovators Award.', href: '/record/#wins' },
     { datetime: '2026-07-09', date: '9 Jul 2026', text: 'Published the story behind FormPilot and our Open Loop win.', href: '/about/#writing-open-loop-2026-formpilot-winner' },
@@ -180,7 +179,7 @@ export const site = {
         name: 'Competitions and hackathons',
         rows: [
           { when: '5 to 7 Nov 2026', what: 'ETHGlobal Mumbai, with my team', where: 'Mumbai', result: 'Participated', tier: 'minor' },
-          { when: '10 Oct 2026', what: 'OpenAI DevDay Exchange community hackathon, selected from thousands of applications', where: 'Bengaluru', result: 'Top 41', tier: 'win' },
+          { when: '10 Oct 2026', what: 'OpenAI DevDay Exchange community hackathon, about 150 chosen from over 1,000 applicants', where: 'Bengaluru', result: 'Took part', tier: 'win' },
           { when: '29 to 30 Aug 2026', what: 'The Hive Sprint, Eligent built in 24 hours', where: 'Startup Park Bengaluru', result: 'Built' },
           { when: '25 to 26 Apr 2026', what: 'Open Loop 2026, FormPilot with my team', where: 'Yenepoya, Mangaluru', result: '1st of 121 teams', tier: 'win' },
           { when: 'Apr 2026', what: 'Hack BLR 2026, VoiceRx, solo', where: 'Bengaluru', result: 'Top 40 of 2,500+', tier: 'win' },
@@ -195,14 +194,13 @@ export const site = {
         name: 'Open source',
         rows: [
           { when: '2026', what: 'crewai-recipes, Maintainer and ECSoC Project Admin', where: 'GitHub', result: 'MIT licensed' },
-          { when: '2026', what: 'GirlScript Summer of Code', where: 'GitHub', result: '18 PRs merged' },
+          { when: '2026', what: 'GirlScript Summer of Code', where: 'GitHub', result: '11 PRs merged' },
         ],
       },
       {
         name: 'Entrepreneurship',
         rows: [
           { when: 'Aug 2025 to now', what: 'Founder, KĀRYO', where: 'Bengaluru', result: 'Active agency' },
-          { when: 'To date', what: 'Revenue through the agency and my products', where: '', result: '6 figures' },
           { when: '2026 to 2027', what: 'EDC President 2026-27, Entrepreneurship Development Club', where: 'NIAT', result: 'Current role', tier: 'win' },
           { when: '2025 · First year of B.Tech', what: 'Finance Head, Entrepreneurship (ED) Club', where: 'NIAT', result: '4+ events, 140+ people' },
         ],
@@ -411,10 +409,10 @@ export const projects: Project[] = [
     serves: 'Students applying for scholarships and other opportunities with strict eligibility rules.',
     contribution: 'I built all of it: the eligibility engine, the website and the Chrome extension.',
     links: [{ label: 'Live product', href: 'https://eligent.karanrajkr.com/' }],
-    facts: [{ k: 'Built', v: '24 hours, The Hive Sprint, 29 and 30 Aug 2026' }, { k: 'Where', v: 'Startup Park Bengaluru' }, { k: 'Status', v: 'Live, with paying users' }],
+    facts: [{ k: 'Built', v: '24 hours, The Hive Sprint, 29 and 30 Aug 2026' }, { k: 'Where', v: 'Startup Park Bengaluru' }, { k: 'Status', v: 'Launched 30 Aug 2026, two outside payers' }],
     line: 'Tells students which opportunities they don’t qualify for, and quotes the clause.',
     idea: 'Tell students what they shouldn’t apply to, and quote the clause.',
-    proof: 'A live product with paying users, first built in 24 hours at The Hive Sprint',
+    proof: 'Built in 24 hours at The Hive Sprint. Two people outside the team paid ₹99 each that day.',
     how: {
       kind: 'verdicts',
       title: 'Three verdicts',
@@ -471,7 +469,7 @@ export const projects: Project[] = [
     links: [],
     line: 'A client website, designed and shipped through KĀRYO.',
     sections: [
-      { heading: 'What it is', text: 'A client website for ISKCON Visakhapatnam, shipped through KĀRYO with Next.js 14 and Tailwind.' },
+      { heading: 'What it is', text: 'A website KĀRYO built for ISKCON Visakhapatnam with Next.js 14 and Tailwind.' },
     ],
   },
   {
